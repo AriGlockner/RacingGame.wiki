@@ -1,1 +1,1 @@
-Welcome to the RacingGame wiki!
+Welcome to my Racing Game. I have yet to determine a name so if you can find a better one let me know. This is a simple racing game currently being developed in Unity.
